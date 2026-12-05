@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Agency Name | AI Voice Agents &amp; Business Automation</title>
+<meta name="description" content="We build AI voice agents, chatbots and automation systems that answer calls, capture leads and run your business 24/7.">
+<meta property="og:title" content="Your Agency Name | AI Workforce for Your Business">
+<meta property="og:description" content="We Build AI That Works While You Sleep.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;700&family=Instrument+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#030308;--ink:#eef0ff;--mute:#8d93b8;--blue:#3d7bff;--vio:#8a5cff;--cyan:#27e3ff;--glass:rgba(255,255,255,.045);--line:rgba(140,160,255,.18);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#030308;--ink:#eef0ff}}
+:root[data-theme="dark"]{--bg:#030308}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:Sora,"Segoe UI",system-ui,sans-serif;font-weight:500;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:8px;z-index:99}.skip:focus{left:8px}
+section{position:relative;padding:clamp(72px,11vw,150px) 6vw}
+.wrap{max-width:1180px;margin:0 auto}
+h2{font-size:clamp(30px,4.6vw,58px);max-width:18ch}
+.lead{color:var(--mute);max-width:56ch;margin-top:18px}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:24px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:99px;font:500 16px Sora,sans-serif;cursor:pointer;border:1px solid var(--line);background:var(--glass);color:var(--ink);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(61,123,255,.35)}
+.btn.pri{background:linear-gradient(110deg,var(--blue),var(--vio));border-color:transparent}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 6vw 14px;background:linear-gradient(#030308cc,transparent)}
+.brand{font-size:20px;display:flex;gap:10px;align-items:center}
+.dot{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--cyan) 35%,var(--vio));box-shadow:0 0 18px var(--cyan)}
+nav .links{display:flex;gap:26px;color:var(--mute);font-size:15px}nav .links a:hover{color:var(--ink)}
+@media(max-width:760px){nav .links{display:none}}
+/* hero */
+#hero{min-height:100vh;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding-top:120px}
+#hero .txt{position:relative;z-index:2;max-width:640px}
+#hero h1{font-size:clamp(38px,6.4vw,84px)}
+#hero p{color:var(--mute);margin:22px 0 34px;max-width:50ch;font-size:19px}
+.tag{font:500 14px Sora;color:var(--cyan);margin-bottom:18px;display:block}
+canvas.orb{position:absolute;inset:0;width:100%;height:100%;display:block}
+#hero .stage{position:absolute;top:0;bottom:0;right:0;width:min(66vw,900px)}
+@media(max-width:860px){#hero .stage{width:100%;opacity:.55;top:12%}}
+.chip{position:absolute;z-index:3;padding:9px 16px;border-radius:99px;font-size:14px;display:flex;gap:9px;align-items:center;animation:bob 6s ease-in-out infinite}
+.chip i{width:8px;height:8px;border-radius:50%;background:#35f0a0;box-shadow:0 0 10px #35f0a0}
+.c1{top:24%;right:10%}.c2{bottom:26%;right:4%;animation-delay:-2s}.c3{bottom:16%;right:36%;animation-delay:-4s}
+@media(max-width:860px){.chip{display:none}}
+@keyframes bob{50%{transform:translateY(-12px)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:54px}
+.stat{padding:34px;position:relative;overflow:hidden}
+.stat b{display:block;font:500 clamp(40px,5vw,64px) Sora;background:linear-gradient(120deg,var(--cyan),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat svg{position:absolute;right:22px;top:22px;width:34px;stroke:var(--cyan);fill:none;stroke-width:1.6;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+small.note{display:block;margin-top:18px;color:var(--mute);font-size:13px}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:54px;perspective:1100px}
+.tilt{padding:30px;position:relative;transition:transform .2s,box-shadow .3s,border-color .3s;transform-style:preserve-3d}
+.tilt:hover{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue),0 20px 60px rgba(61,123,255,.28)}
+.ico{width:76px;height:76px;margin-bottom:26px;transform:translateZ(40px);filter:drop-shadow(0 12px 18px rgba(61,123,255,.5))}
+.tilt h3{font-size:22px;margin-bottom:14px;transform:translateZ(24px)}
+.tilt ul{list-style:none;padding:0;color:var(--mute);font-size:15px;display:grid;gap:6px}
+.tilt li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--cyan);margin-right:10px}
+/* voice */
+#voice{background:radial-gradient(ellipse at 50% 40%,#10124a55,transparent 70%)}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:50px}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr}}
+.vstage{position:relative;aspect-ratio:1;max-height:520px;width:100%}
+.wave{display:flex;gap:4px;align-items:center;justify-content:center;height:60px;margin:12px 0}
+.wave span{width:4px;height:8px;border-radius:4px;background:linear-gradient(var(--cyan),var(--vio));transition:height .15s}
+.chat{padding:22px;min-height:340px;display:flex;flex-direction:column;gap:12px}
+.msg{max-width:85%;padding:12px 16px;border-radius:18px;font-size:15px;animation:in .4s}
+.msg.ai{background:#27348a55;border:1px solid var(--line);align-self:flex-start}
+.msg.me{background:linear-gradient(110deg,var(--blue),var(--vio));align-self:flex-end}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.status{font:500 14px Sora;color:var(--cyan);min-height:22px;text-align:center}
+.mic{width:64px;height:64px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(130deg,var(--blue),var(--vio));display:grid;place-items:center;box-shadow:0 0 0 0 #3d7bff88;color:#fff}
+.mic.on{animation:pulse 1.4s infinite}
+@keyframes pulse{to{box-shadow:0 0 0 26px #3d7bff00}}
+.mic svg{width:26px;stroke:#fff;fill:none;stroke-width:1.8}
+/* timeline */
+.tl{display:flex;gap:18px;overflow-x:auto;padding:60px 4px 20px;position:relative;scroll-snap-type:x mandatory}
+.tl::before{content:"";position:absolute;left:0;right:0;top:78px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--vio));box-shadow:0 0 14px var(--cyan);transform-origin:left;transform:scaleX(0);transition:transform 1.8s ease}
+.tl.go::before{transform:scaleX(1)}
+.step{flex:0 0 220px;scroll-snap-align:start;position:relative}
+.step .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--cyan);box-shadow:0 0 16px #27e3ff66;margin-bottom:22px;font:500 15px Sora;transform:rotate(45deg)}
+.step .n b{transform:rotate(-45deg);font-weight:500}
+.step h3{font-size:20px;margin-bottom:6px}.step p{color:var(--mute);font-size:15px}
+/* industries */
+.ind{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:50px}
+.i{padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.i::before{content:attr(data-e);position:absolute;top:10px;right:14px;font-size:64px;opacity:.9;transition:transform .4s;filter:saturate(1.2) drop-shadow(0 0 18px var(--vio))}
+.i::after{content:"";position:absolute;inset:auto -20% -60% -20%;height:90%;background:radial-gradient(var(--vio),transparent 65%);opacity:.25;transition:opacity .3s}
+.i:hover{transform:translateY(-6px);border-color:var(--cyan)}.i:hover::before{transform:scale(1.2) rotate(-8deg)}.i:hover::after{opacity:.55}
+.i h3{font-size:19px;position:relative;z-index:1}
+/* cases */
+.case{padding:28px;display:flex;flex-direction:column;gap:16px}
+.demo{align-self:flex-start;font-size:12px;padding:4px 12px;border-radius:99px;border:1px dashed var(--cyan);color:var(--cyan)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:16px;border-radius:16px;background:#0a0c2a;border:1px solid var(--line);font-size:13px}
+.flow span{padding:5px 10px;border-radius:8px;background:#1b2275aa}.flow em{color:var(--cyan);font-style:normal}
+.case p{color:var(--mute);font-size:15px}
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 50px;margin-top:46px}
+.why div{padding:22px 0;border-top:1px solid var(--line);display:flex;gap:16px;align-items:center;font:500 19px Sora}
+.why svg{width:22px;flex:none;stroke:var(--cyan);fill:none;stroke-width:2}
+/* cta */
+#cta{text-align:center;overflow:hidden;min-height:90vh;display:grid;place-items:center}
+#cta .stage{position:absolute;inset:0;opacity:.7}
+#cta .wrap{position:relative;z-index:2}#cta h2{margin:0 auto;font-size:clamp(34px,6vw,76px);max-width:16ch}#cta .lead{margin:18px auto 34px}#cta .row{justify-content:center}
+footer{padding:60px 6vw calc(40px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+footer ul{list-style:none;padding:0;display:flex;gap:26px;flex-wrap:wrap;color:var(--mute)}footer a:hover{color:var(--ink)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><a class="brand" href="#hero"><span class="dot"></span>Your Agency Name</a>
+<div class="links"><a href="#services">Services</a><a href="#voice">Voice demo</a><a href="#process">Process</a><a href="#work">Portfolio</a><a href="#contact">Contact</a></div></nav>
+
+<main id="main">
+<section id="hero">
+ <div class="stage" aria-hidden="true"><canvas class="orb" data-orb="hero"></canvas></div>
+ <span class="chip glass c1"><i></i>AI Voice Agent Online</span>
+ <span class="chip glass c2"><i></i>24/7 Availability</span>
+ <span class="chip glass c3"><i></i>Smart Automation Active</span>
+ <div class="wrap"><div class="txt">
+  <span class="tag">We Build AI That Works While You Sleep.</span>
+  <h1>Your Business Deserves an AI Workforce.</h1>
+  <p>Intelligent AI voice agents and automation systems that handle conversations, capture leads, and automate your business 24/7.</p>
+  <div class="row"><a class="btn pri" href="#contact">Book a Free Strategy Call</a><a class="btn" href="#services">Explore Our Solutions</a></div>
+ </div></div>
+</section>
+
+<section id="trust"><div class="wrap">
+ <h2 class="rv">Your Next Employee Might Be Artificial Intelligence.</h2>
+ <div class="stats" id="stats"></div>
+ <small class="note">Placeholder metrics. Edit the CONFIG.stats list at the top of the script to add your own verified numbers.</small>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <h2 class="rv">AI systems built around how you work.</h2>
+ <p class="lead">Four core services. Each one is custom-built and connected to the tools you already use.</p>
+ <div class="cards" id="svc"></div>
+</div></section>
+
+<section id="voice"><div class="wrap">
+ <h2 class="rv">Meet Your 24/7 AI Voice Agent.</h2>
+ <p class="lead">A scripted visual demo of how a call could sound and flow. It is not a live AI conversation and does not use your microphone.</p>
+ <div class="vgrid">
+  <div class="vstage" aria-hidden="true"><canvas class="orb" data-orb="voice"></canvas></div>
+  <div>
+   <div class="glass chat" id="chat" aria-live="polite"><div class="msg ai">Hi, thanks for calling. How can I help today?</div></div>
+   <div class="wave" id="wave" aria-hidden="true"></div>
+   <div class="status" id="status">Press the button to play the demo call</div>
+   <div class="row" style="justify-content:center;align-items:center;margin-top:10px">
+    <button class="mic" id="mic" aria-label="Play demo conversation"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+    <button class="btn pri" id="talk">Talk to Our AI Agent</button>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <h2 class="rv">From first call to full autopilot.</h2>
+ <div class="tl" id="tl" tabindex="0" aria-label="Process timeline"></div>
+</div></section>
+
+<section id="industries"><div class="wrap">
+ <h2 class="rv">Built for the businesses that never stop talking to customers.</h2>
+ <div class="ind" id="ind"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <h2 class="rv">Example projects.</h2>
+ <p class="lead">Concept demos that show how we would approach each system. They are not client results.</p>
+ <div class="cards" id="cases" style="perspective:none"></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+ <h2 class="rv">Not Just AI. A Smarter Way to Run Your Business.</h2>
+ <div class="why" id="whyl"></div>
+</div></section>
+
+<section id="cta"><div class="stage" aria-hidden="true"><canvas class="orb" data-orb="cta"></canvas></div>
+ <div class="wrap" id="contact">
+  <h2>Ready to Put Your Business on Autopilot?</h2>
+  <p class="lead">Let's build an intelligent workforce that works around the clock.</p>
+  <div class="row"><a class="btn pri" href="mailto:hello@youragency.com?subject=Free%20consultation">Book Your Free Consultation</a><a class="btn" href="mailto:hello@youragency.com">Contact Our Team</a></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ <div><a class="brand" href="#hero"><span class="dot"></span>Your Agency Name</a><p style="color:var(--mute);margin-top:12px">Building the Future of Intelligent Business.</p></div>
+ <ul><li><a href="#hero">About</a></li><li><a href="#services">Services</a></li><li><a href="#work">Portfolio</a></li><li><a href="#contact">Contact</a></li><li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/" rel="noopener">Instagram</a></li><li><a href="mailto:hello@youragency.com">Email</a></li></ul>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+// ---- Edit your content here ----
+const CONFIG={email:"hello@youragency.com",
+ stats:[{v:24,suf:"/7",l:"AI Availability"},{v:"Instant",l:"Lead Response"},{v:"Auto",l:"Automated Workflows"}]};
+const $=s=>document.querySelector(s),el=(h)=>{const t=document.createElement("template");t.innerHTML=h.trim();return t.content.firstChild};
+const S=(d)=>`<svg viewBox="0 0 24 24">${d}</svg>`;
+const ico=(a,b)=>`<svg class="ico" viewBox="0 0 80 80"><defs><linearGradient id="g${a}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27e3ff"/><stop offset="1" stop-color="#8a5cff"/></linearGradient></defs>${b.replace(/GRAD/g,`url(#g${a})`)}</svg>`;
+const svcs=[
+ ["AI Voice Agents",["Answers incoming calls","Makes outbound calls","Books appointments","Qualifies leads","Handles customer queries"],ico(1,'<rect x="28" y="10" width="24" height="38" rx="12" fill="GRAD"/><path d="M18 40a22 22 0 0 0 44 0M40 62v10" stroke="GRAD" stroke-width="4" fill="none" stroke-linecap="round"/>')],
+ ["AI Chatbots",["Website AI assistants","WhatsApp automation","Lead generation","Customer support"],ico(2,'<path d="M12 16h56v36H44L28 68V52H12z" fill="GRAD"/><circle cx="28" cy="34" r="4" fill="#030308"/><circle cx="40" cy="34" r="4" fill="#030308"/><circle cx="52" cy="34" r="4" fill="#030308"/>')],
+ ["Business Process Automation",["CRM automation","Email automation","Lead management","Automated follow-ups"],ico(3,'<circle cx="40" cy="40" r="12" fill="GRAD"/><path d="M40 8v14M40 58v14M8 40h14M58 40h14M17 17l10 10M53 53l10 10M63 17L53 27M27 53L17 63" stroke="GRAD" stroke-width="5" stroke-linecap="round"/>')],
+ ["AI Appointment Booking",["Automated scheduling","Calendar integration","Appointment reminders"],ico(4,'<rect x="12" y="18" width="56" height="52" rx="10" fill="GRAD"/><path d="M26 10v14M54 10v14" stroke="GRAD" stroke-width="5" stroke-linecap="round"/><path d="M28 46l9 9 16-18" stroke="#030308" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')]];
+$("#svc").append(...svcs.map(s=>el(`<article class="glass tilt rv">${s[2]}<h3>${s[0]}</h3><ul>${s[1].map(x=>`<li>${x}</li>`).join("")}</ul></article>`)));
+// tilt
+document.querySelectorAll(".tilt").forEach(c=>{c.addEventListener("pointermove",e=>{if(e.pointerType==="touch")return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
+// stats
+const orbit='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4"/></svg>';
+$("#stats").append(...CONFIG.stats.map(s=>el(`<div class="glass stat rv">${orbit}<b data-n="${typeof s.v==="number"?s.v:""}" data-suf="${s.suf||""}">${s.v}${s.suf||""}</b><span style="color:var(--mute)">${s.l}</span></div>`)));
+// timeline
+const steps=[["Discover","Understand business challenges."],["Design","Build customized AI solutions."],["Integrate","Connect AI to existing business tools."],["Automate","Launch intelligent workflows."],["Scale","Optimize and grow operations."]];
+$("#tl").append(...steps.map((s,i)=>el(`<div class="step"><div class="n"><b>${i+1}</b></div><h3>${s[0]}</h3><p>${s[1]}</p></div>`)));
+// industries
+const inds=[["Real Estate","🏙️"],["Healthcare","🩺"],["E-commerce","🛍️"],["Restaurants","🍽️"],["Education","🎓"],["Home Services","🔧"],["Financial Services","💳"],["Marketing Agencies","📣"]];
+$("#ind").append(...inds.map(s=>el(`<div class="glass i" data-e="${s[1]}"><h3>${s[0]}</h3></div>`)));
+// cases
+const cases=[["AI Real Estate Calling Assistant","Calls new property enquiries, qualifies buyers and books viewings.",["Enquiry","AI call","Qualify","Book viewing","CRM"]],["AI Customer Support Agent","Answers common questions on chat and WhatsApp, and hands complex cases to a person.",["Message","AI reply","Check FAQ","Escalate","Ticket"]],["Automated Lead Generation System","Captures leads from forms, scores them and starts follow-ups automatically.",["Form","Score","Email","Follow-up","Sales alert"]]];
+$("#cases").append(...cases.map(c=>el(`<article class="glass case rv"><span class="demo">Demo concept</span><h3 style="font-size:21px">${c[0]}</h3><div class="flow" aria-label="Workflow diagram">${c[2].map(x=>`<span>${x}</span>`).join("<em>›</em>")}</div><p>${c[1]}</p></article>`)));
+// why
+const ck='<svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>';
+$("#whyl").append(...["Custom-built AI solutions","24/7 automation","Seamless integrations","Scalable systems","Reduced repetitive work","Personalized support"].map(t=>el(`<div class="rv">${ck}${t}</div>`)));
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target);
+ const b=e.target.querySelector&&e.target.querySelector("b[data-n]");if(b&&b.dataset.n){const n=+b.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400);b.textContent=Math.round(n*p)+b.dataset.suf;if(p<1)requestAnimationFrame(f)})(t0)}}),{threshold:.2});
+document.querySelectorAll(".rv").forEach(n=>io.observe(n));
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("go");o.unobserve(e.target)}}),{threshold:.3}).observe($("#tl"));
+
+// ---- 3D orb ----
+const mouse={x:0,y:0};addEventListener("pointermove",e=>{mouse.x=e.clientX/innerWidth*2-1;mouse.y=-(e.clientY/innerHeight*2-1)});
+const energy={v:.25};// 0 idle .. 1 speaking
+function orb(cv){
+ const mobile=innerWidth<760,R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:!mobile});
+ R.setPixelRatio(Math.min(devicePixelRatio,mobile?1.25:1.75));
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,50);cam.position.z=6;
+ const g=new THREE.Group();sc.add(g);
+ const core=new THREE.Mesh(new THREE.SphereGeometry(1.5,64,64),new THREE.ShaderMaterial({transparent:true,uniforms:{t:{value:0},e:{value:.25}},
+  vertexShader:"uniform float t,e;varying vec3 n,p;void main(){n=normalize(normalMatrix*normal);vec3 q=position;q+=normal*(sin(q.x*3.+t*2.)+sin(q.y*4.+t*1.6)+sin(q.z*3.5+t*2.4))*.045*(.4+e);p=q;gl_Position=projectionMatrix*modelViewMatrix*vec4(q,1.);}",
+  fragmentShader:"varying vec3 n,p;uniform float t;void main(){float f=pow(1.-abs(n.z),2.2);vec3 a=vec3(.15,.35,1.),b=vec3(.55,.3,1.),c=vec3(.15,.9,1.);vec3 col=mix(a,b,.5+.5*sin(p.y*2.+t))+c*f*1.2;gl_FragColor=vec4(col*(.35+f),.55+f*.45);}"}));
+ g.add(core);
+ const wire=new THREE.Mesh(new THREE.IcosahedronGeometry(1.85,2),new THREE.MeshBasicMaterial({color:0x5b7cff,wireframe:true,transparent:true,opacity:.18}));g.add(wire);
+ const rings=[0,1,2].map(i=>{const m=new THREE.Mesh(new THREE.RingGeometry(1.9,1.93,96),new THREE.MeshBasicMaterial({color:0x27e3ff,transparent:true,side:2}));m.userData.o=i/3;g.add(m);return m});
+ const N=mobile?350:900,pos=new Float32Array(N*3);for(let i=0;i<N;i++){const r=2.3+Math.random()*2,a=Math.random()*6.283,b=Math.acos(2*Math.random()-1);pos.set([r*Math.sin(b)*Math.cos(a),r*Math.sin(b)*Math.sin(a),r*Math.cos(b)],i*3)}
+ const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pos,3));
+ const pts=new THREE.Points(pg,new THREE.PointsMaterial({size:.03,color:0x8fb4ff,transparent:true,opacity:.8}));sc.add(pts);
+ let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+ const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;let T=0;
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;if(w&&(cv.width!==w*R.getPixelRatio()|0)){R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}}
+ (function loop(){requestAnimationFrame(loop);if(!vis)return;size();T+=reduce?0:.012;const e=energy.v;
+  core.material.uniforms.t.value=T;core.material.uniforms.e.value=e;
+  g.rotation.y+=(mouse.x*.6-g.rotation.y)*.04+.002;g.rotation.x+=(-mouse.y*.4-g.rotation.x)*.04;
+  g.position.y=Math.sin(T*1.5)*.12;wire.rotation.y=T*.3;pts.rotation.y=T*.06;
+  rings.forEach(m=>{const p=(T*.5*(.6+e)+m.userData.o)%1;m.scale.setScalar(1+p*(.5+e));m.material.opacity=(1-p)*(.25+e*.5);m.rotation.x=1.2});
+  R.render(sc,cam)})();
+}
+if(window.THREE)document.querySelectorAll("canvas.orb").forEach(orb);
+
+// ---- Scripted voice demo (no microphone, no live AI) ----
+const wave=$("#wave");for(let i=0;i<36;i++)wave.append(document.createElement("span"));
+const bars=[...wave.children];let wt=0;
+setInterval(()=>{wt+=.4;bars.forEach((b,i)=>b.style.height=(6+Math.abs(Math.sin(wt+i*.5))*energy.v*54*(.4+Math.random()*.6))+"px")},90);
+const script=[["me","Hi, I'd like to book a viewing for the two-bedroom apartment."],["ai","Happy to help. Which day works best for you this week?"],["me","Thursday afternoon, if possible."],["ai","Thursday at 3 PM is open. I can confirm it and send a reminder to your phone."],["me","Perfect, thanks."],["ai","Done. You're booked for Thursday at 3 PM. Anything else I can help with?"]];
+let running=false;const chat=$("#chat"),st=$("#status"),mic=$("#mic");
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function demo(){if(running)return;running=true;mic.classList.add("on");chat.innerHTML="";
+ for(const [w,t] of script){
+  if(w==="me"){st.textContent="Listening…";energy.v=.55;await wait(1100)}else{st.textContent="Speaking…";energy.v=1}
+  chat.append(el(`<div class="msg ${w}">${t}</div>`));chat.scrollTop=chat.scrollHeight;await wait(1500+t.length*18);energy.v=.25}
+ st.textContent="Demo finished. Press again to replay.";mic.classList.remove("on");running=false}
+mic.onclick=demo;$("#talk").onclick=demo;
+document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.href=a.href.replace("hello@youragency.com",CONFIG.email));
+</script>
+</body>
+</html>
